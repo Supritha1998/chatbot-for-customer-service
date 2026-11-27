@@ -1,0 +1,329 @@
+{
+  "greeting": {
+    "patterns": [
+      "hi",
+      "hello",
+      "hey there",
+      "good morning",
+      "good evening",
+      "hello, anyone there",
+      "hi there",
+      "hey",
+      "howdy",
+      "greetings",
+      "hello support",
+      "hi, i need some help",
+      "hello there",
+      "good afternoon",
+      "hi support",
+      "is anyone there",
+      "hey, can you help me"
+    ],
+    "responses": [
+      "Hello! I'm the support assistant. I can help with orders, refunds, cancellations, billing, shipping and account issues. What do you need?"
+    ]
+  },
+  "goodbye": {
+    "patterns": [
+      "bye",
+      "goodbye",
+      "see you later",
+      "thanks, that's all",
+      "thank you bye",
+      "that is all i needed",
+      "nothing else, thanks",
+      "ok thanks, bye",
+      "have a nice day",
+      "talk to you later",
+      "thanks a lot",
+      "cheers, bye",
+      "thanks bye",
+      "ok bye",
+      "that's all, thank you",
+      "thank you so much",
+      "no more questions, thanks"
+    ],
+    "responses": [
+      "Glad I could help! Have a great day."
+    ]
+  },
+  "order_status": {
+    "patterns": [
+      "where is my order",
+      "track my order",
+      "what is the status of my order",
+      "has my order shipped yet",
+      "i want to check my order status",
+      "order tracking please",
+      "when will my package arrive",
+      "can you tell me where my parcel is",
+      "status of order",
+      "i haven't received my order",
+      "check delivery status",
+      "is my order on the way",
+      "my parcel has not arrived yet",
+      "when will my order be delivered",
+      "track my package",
+      "order status",
+      "where is my package",
+      "my delivery is late",
+      "is my order dispatched",
+      "expected delivery date of my order",
+      "parcel still not received",
+      "tracking number for my order"
+    ],
+    "responses": []
+  },
+  "refund": {
+    "patterns": [
+      "i want a refund",
+      "how do i get my money back",
+      "refund my order",
+      "i want to return this product",
+      "the item is damaged and i want a refund",
+      "how long does a refund take",
+      "i received the wrong item, refund me",
+      "request a return",
+      "money back please",
+      "i am not satisfied, i want to return it",
+      "start a return",
+      "can i return my purchase",
+      "return my item",
+      "refund status",
+      "where is my refund",
+      "product is defective i want my money back",
+      "send back the product",
+      "exchange or refund",
+      "received damaged product",
+      "return policy",
+      "wrong product delivered",
+      "item not as described"
+    ],
+    "responses": []
+  },
+  "cancellation": {
+    "patterns": [
+      "cancel my order",
+      "i want to cancel",
+      "please cancel my purchase",
+      "how do i cancel an order",
+      "i changed my mind, cancel it",
+      "stop my order",
+      "cancel the order i just placed",
+      "i ordered by mistake, cancel",
+      "can i cancel my subscription",
+      "i want to cancel my service",
+      "cancel it right away",
+      "i no longer want this order",
+      "cancel order",
+      "cancel my subscription",
+      "i want to cancel my purchase",
+      "how to cancel",
+      "please cancel it",
+      "cancel the order before shipping",
+      "discontinue my service",
+      "stop my subscription",
+      "cancel my booking",
+      "undo my order"
+    ],
+    "responses": []
+  },
+  "billing": {
+    "patterns": [
+      "i was charged twice",
+      "there is a wrong charge on my card",
+      "where can i download my invoice",
+      "why is my bill higher this month",
+      "i need a copy of my receipt",
+      "update my payment method",
+      "my payment failed",
+      "how do i change my billing address",
+      "unknown transaction on my statement",
+      "what payment methods do you accept",
+      "i was overcharged",
+      "problem with my payment",
+      "double charged on my card",
+      "incorrect amount charged",
+      "send me my invoice",
+      "payment deducted but order not placed",
+      "how to pay for my order",
+      "change my card details",
+      "receipt for my purchase",
+      "refund not shown on my statement",
+      "charged more than the price",
+      "payment methods",
+      "bill is wrong",
+      "gst invoice"
+    ],
+    "responses": [
+      "For billing issues: you can download invoices under Account > Billing. If you see a duplicate or unknown charge, reply with your order number and our billing team will review it within 2 business days. Accepted payment methods: cards, UPI, net banking and wallets."
+    ]
+  },
+  "shipping": {
+    "patterns": [
+      "how long does shipping take",
+      "do you offer free delivery",
+      "what are the shipping charges",
+      "do you ship internationally",
+      "can i change my delivery address",
+      "what is the delivery time",
+      "do you have express shipping",
+      "which couriers do you use",
+      "delivery options available",
+      "how much is delivery",
+      "can i choose a delivery date",
+      "shipping policy",
+      "how long will delivery take",
+      "delivery charges",
+      "shipping cost",
+      "do you deliver to my city",
+      "how many days for delivery",
+      "is shipping free",
+      "do you ship abroad",
+      "change delivery address before dispatch",
+      "express delivery available",
+      "which courier will deliver",
+      "standard shipping time",
+      "delivery fee"
+    ],
+    "responses": [
+      "Standard shipping takes 3-5 business days and express takes 1-2 days. Delivery is free on orders above 500. International shipping is available to selected countries. Address changes are possible before the order is dispatched."
+    ]
+  },
+  "account_issue": {
+    "patterns": [
+      "i forgot my password",
+      "i can't log in to my account",
+      "how do i reset my password",
+      "change my email address",
+      "my account is locked",
+      "how to update my phone number",
+      "i want to delete my account",
+      "unable to sign in",
+      "i did not get the verification code",
+      "how do i create an account",
+      "update my profile details",
+      "login is not working",
+      "reset my password",
+      "forgot password",
+      "cannot sign in",
+      "account locked",
+      "change my registered email",
+      "update mobile number",
+      "delete my account",
+      "otp not received",
+      "create new account",
+      "login problem",
+      "unable to access my account",
+      "change my name on the account"
+    ],
+    "responses": [
+      "For account problems: use 'Forgot password' on the login page to reset it. If your account is locked, it unlocks automatically after 30 minutes, or you can ask for a human agent and we'll unlock it for you."
+    ]
+  },
+  "human_agent": {
+    "patterns": [
+      "i want to talk to a human",
+      "connect me to an agent",
+      "let me speak to a real person",
+      "i need customer care executive",
+      "transfer me to support staff",
+      "talk to a representative",
+      "i want to speak to a manager",
+      "get me a live agent",
+      "human please",
+      "can i call someone",
+      "i want to file a complaint",
+      "escalate my issue",
+      "talk to a person",
+      "speak to customer care",
+      "i need a human",
+      "connect me with support team",
+      "live chat with agent",
+      "call me back",
+      "contact customer support",
+      "speak with someone",
+      "i want to complain",
+      "raise a complaint",
+      "transfer to a human",
+      "real person please"
+    ],
+    "responses": [
+      "Sure, I'm connecting you to a human agent. Please share your order number and a short description so they can help quickly."
+    ]
+  },
+  "exchange": {
+    "patterns": [
+      "i want to exchange my product",
+      "can i swap this item for another size",
+      "exchange this for a different color",
+      "i need a replacement",
+      "replace my item",
+      "wrong size, i want an exchange",
+      "can i exchange it",
+      "change the product i received",
+      "swap my order",
+      "i would like a different size",
+      "product exchange policy",
+      "exchange my purchase"
+    ],
+    "responses": []
+  },
+  "coupon": {
+    "patterns": [
+      "do you have any discount codes",
+      "i have a coupon code",
+      "how do i apply a promo code",
+      "any offers available",
+      "coupon not working",
+      "where can i enter my voucher",
+      "current deals and offers",
+      "is there a sale going on",
+      "discount on my first order",
+      "promo code not applied",
+      "how to use a coupon",
+      "do you have offers"
+    ],
+    "responses": [
+      "Use code WELCOME10 for 10% off your first order. Enter it in the 'Apply coupon' box at checkout. Codes can't be combined, and they don't apply to already discounted items."
+    ]
+  },
+  "store_info": {
+    "patterns": [
+      "what are your working hours",
+      "when are you open",
+      "what time does support close",
+      "customer care phone number",
+      "how can i contact you",
+      "support email address",
+      "what is your office address",
+      "are you open on sundays",
+      "contact details",
+      "customer service timings",
+      "business hours",
+      "how do i reach support"
+    ],
+    "responses": [
+      "Our support team is available Mon-Sat, 9 AM to 8 PM IST. You can reach us at support@example.com or 1800-000-000 (toll free)."
+    ]
+  },
+  "change_address": {
+    "patterns": [
+      "change my delivery address",
+      "i entered the wrong address",
+      "update shipping address for my order",
+      "deliver to a different address",
+      "edit my address",
+      "wrong pincode on my order",
+      "send it to my office instead",
+      "modify delivery location",
+      "address correction",
+      "can i change where it is delivered",
+      "new address for my order",
+      "update my address"
+    ],
+    "responses": [
+      "Delivery addresses can be changed only while an order is still 'Processing'. Please share your order number with a human agent, who can update it before dispatch. Once shipped, the address can't be changed."
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+order_id,customer,email,item,price,status,days_ago,eta_days
+10001,Asha Rao,asha.rao@example.com,Smart Watch,5999,Shipped,3,2
+10002,Ravi Kumar,ravi.kumar@example.com,Phone Case,399,Delivered,10,
+10003,Meera Nair,meera.nair@example.com,Yoga Mat,899,Processing,1,5
+10004,Kiran Shah,kiran.shah@example.com,Running Shoes,3999,Delivered,45,
+10005,Priya Menon,priya.menon@example.com,Wireless Earbuds,2499,Shipped,4,1
+10006,Arjun Das,arjun.das@example.com,Laptop Bag,1799,Processing,0,4
+10007,Sneha Iyer,sneha.iyer@example.com,Bluetooth Speaker,3299,Delivered,20,
+10008,Vikram Singh,vikram.singh@example.com,Backpack,2199,Shipped,5,3
+10009,Divya Reddy,divya.reddy@example.com,Desk Lamp,1299,Delivered,6,
+10010,Rahul Verma,rahul.verma@example.com,Water Bottle,499,Processing,2,3
