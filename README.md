@@ -20,7 +20,7 @@ Includes a command-line interface and a **Streamlit** web demo.
 
 \---
 
-## 🧠 How It Works
+## How It Works
 
 For every message, the bot follows this flow:
 
@@ -98,7 +98,7 @@ pip install -r requirements.txt
 
 \---
 
-## ▶️ Running the Project
+## Running the Project
 
 **Web demo (Streamlit)**
 
