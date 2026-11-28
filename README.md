@@ -6,7 +6,7 @@ Includes a command-line interface and a **Streamlit** web demo.
 
 \---
 
-## ✨ Features
+## Features
 
 * **Intent recognition** using text preprocessing, TF-IDF (unigrams + bigrams) and cosine similarity
 * **13 intents:** greeting, goodbye, order status, refund, cancellation, exchange, billing, shipping, account issue, coupon, store info, change address, human agent
@@ -45,7 +45,7 @@ User message
 
 \---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 support\_chatbot/
@@ -63,13 +63,13 @@ support\_chatbot/
 
 \---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 Python · scikit-learn · NLTK · SQLite · Streamlit · Matplotlib
 
 \---
 
-## 🚀 Setup \& Installation
+## Setup \& Installation
 
 **1. Clone the repository**
 
@@ -108,7 +108,7 @@ streamlit run app.py
 
 
 
-## 💡 Example Conversation
+## Example Conversation
 
 ```
 You: Where is my order 10001?
@@ -128,7 +128,7 @@ Demo orders are in `orders.csv`. Use an order's email when the bot asks for veri
 
 \---
 
-## 📊 Evaluation
+## Evaluation
 
 `evaluate.py` splits the example phrases 75/25, trains the matcher on the training split and tests it on unseen phrases. It prints accuracy and a classification report and saves a confusion matrix:
 
@@ -136,24 +136,10 @@ Demo orders are in `orders.csv`. Use an order's email when the bot asks for veri
 
 \---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 * Replace similarity matching with a trained classifier (Logistic Regression / SVM) or a transformer model
 * Add multi-language support
 * Connect to a real e-commerce database or API
 * Deploy the Streamlit app online (Streamlit Community Cloud)
 * Add unit tests
-
-\---
-
-## 👤 Author
-
-**SUPRITHA RAJ T**
-GitHub: [@Supritha1998](https://github.com/Supritha1998)
-
-\---
-
-## 📄 License
-
-This project was created for educational and internship purposes.
-
