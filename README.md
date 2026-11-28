@@ -1,54 +1,41 @@
-# 💬 Chatbot for Customer Service
-
-A customer-service chatbot that combines **rule-based logic**, **basic NLP (TF-IDF + cosine similarity)** and a **real SQLite backend**. It answers common queries and can safely handle order actions such as checking status, cancelling, refunding and exchanging, with identity verification, confirmation and an audit log.
-
-Includes a command-line interface and a **Streamlit** web demo.
-
-\---
-
-## Features
-
-* **Intent recognition** using text preprocessing, TF-IDF (unigrams + bigrams) and cosine similarity
-* **13 intents:** greeting, goodbye, order status, refund, cancellation, exchange, billing, shipping, account issue, coupon, store info, change address, human agent
-* **Rule-based layer** (regex) for greetings, goodbyes, human-agent requests, order IDs and emails
-* **Dialogue state machine** that asks follow-up questions (order ID, email, yes/no confirmation)
-* **Safe order actions:** eligibility check (e.g. 30-day return window) → email verification → explicit "yes" confirmation
-* **SQLite database** with persistent order updates and an **audit log** (`events` table) of every action
-* **Human hand-off** when the match confidence is low
-* **Evaluation script** that reports accuracy and generates a confusion matrix
-* **Streamlit UI** with an option to display the NLP pipeline steps
-
-\---
-
-## How It Works
-
+Chatbot for Customer Service
+A customer-service chatbot that combines rule-based logic, basic NLP (TF-IDF + cosine similarity) and a SQLite backend. It answers common queries and can safely handle order actions such as checking status, cancelling, refunding and exchanging, with identity verification, confirmation and an audit log.
+Includes a command-line interface and a Streamlit web demo.
+---
+Features
+Intent recognition using text preprocessing, TF-IDF (unigrams + bigrams) and cosine similarity
+13 intents: greeting, goodbye, order status, refund, cancellation, exchange, billing, shipping, account issue, coupon, store info, change address, human agent
+Rule-based layer (regex) for greetings, goodbyes, human-agent requests, order IDs and emails
+Dialogue state machine that asks follow-up questions (order ID, email, yes/no confirmation)
+Safe order actions: eligibility check (e.g. 30-day return window), then email verification, then explicit "yes" confirmation
+SQLite database with persistent order updates and an audit log (`events` table) of every action
+Human hand-off when the match confidence is low
+Evaluation script that reports accuracy and generates a confusion matrix
+Streamlit UI with an option to display the NLP pipeline steps
+---
+How It Works
 For every message, the bot follows this flow:
-
 ```
 User message
-   │
-   ▼
+   |
+   v
 1. Dialogue state machine  (waiting for order ID / email / yes-no?)
-   │
-   ▼
+   |
+   v
 2. Regex rules             (human agent, greeting, goodbye, order ID, email)
-   │
-   ▼
-3. NLP intent matching     (lowercase → tokenize → stopwords → stemming → TF-IDF → cosine similarity)
-   │
-   ▼
-4. Low similarity (< 0.40) → hand off to a human agent
+   |
+   v
+3. NLP intent matching     (lowercase, tokenize, stopwords, stemming, TF-IDF, cosine similarity)
+   |
+   v
+4. Low similarity (< 0.40) -> hand off to a human agent
 ```
-
-**Module 1: Intent recognition** (`preprocess.py`, `chatbot.py`)
-**Module 2: Order handling** (`db.py`, `chatbot.py`)
-
-\---
-
-## Project Structure
-
+Module 1: Intent recognition (`preprocess.py`, `chatbot.py`)
+Module 2: Order handling (`db.py`, `chatbot.py`)
+---
+Project Structure
 ```
-support\_chatbot/
+support_chatbot/
 ├── app.py              # Streamlit web demo
 ├── cli.py              # Command-line chat
 ├── chatbot.py          # Core bot logic (rules + NLP + dialogue state)
@@ -57,59 +44,49 @@ support\_chatbot/
 ├── evaluate.py         # Accuracy report + confusion matrix
 ├── intents.json        # Intents and example phrases
 ├── orders.csv          # Demo order data (loaded into the database)
-├── confusion\_matrix.png
+├── confusion_matrix.png
 └── requirements.txt
 ```
-
-\---
-
-## Tech Stack
-
-Python · scikit-learn · NLTK · SQLite · Streamlit · Matplotlib
-
-\---
-
-## Setup \& Installation
-
-**1. Clone the repository**
-
+---
+Tech Stack
+Python, scikit-learn, NLTK, SQLite, Streamlit, Matplotlib
+---
+Setup and Installation
+1. Clone the repository
 ```bash
 git clone https://github.com/Supritha1998/chatbot-for-customer-service.git
 cd chatbot-for-customer-service
 ```
-
-**2. Create and activate a virtual environment**
-
+2. Create and activate a virtual environment
 ```bash
 python -m venv venv
 
 # Windows
-venv\\Scripts\\activate
+venv\Scripts\activate
 
 # macOS / Linux
 source venv/bin/activate
 ```
-
-**3. Install dependencies**
-
+3. Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
-
-\---
-
-## Running the Project
-
-**Web demo (Streamlit)**
-
+---
+Running the Project
+Web demo (Streamlit)
 ```bash
 streamlit run app.py
 ```
-
-
-
-## Example Conversation
-
+Command-line chat
+```bash
+python cli.py
+```
+Evaluation
+```bash
+python evaluate.py
+```
+---
+Example Conversation
 ```
 You: Where is my order 10001?
 Bot: Order #10001 (Smart Watch) is shipped and should arrive in about 2 day(s).
@@ -123,23 +100,15 @@ Bot: Thanks, you're verified. You're about to cancel order #10003 (Yoga Mat, ₹
 You: yes
 Bot: Order #10003 (Yoga Mat) has been cancelled and ₹899 will be refunded to your original payment method in 5-7 days.
 ```
-
 Demo orders are in `orders.csv`. Use an order's email when the bot asks for verification.
-
-\---
-
-## Evaluation
-
+---
+Evaluation
 `evaluate.py` splits the example phrases 75/25, trains the matcher on the training split and tests it on unseen phrases. It prints accuracy and a classification report and saves a confusion matrix:
-
-!\[Confusion Matrix](confusion\_matrix.png)
-
-\---
-
-## Future Improvements
-
-* Replace similarity matching with a trained classifier (Logistic Regression / SVM) or a transformer model
-* Add multi-language support
-* Connect to a real e-commerce database or API
-* Deploy the Streamlit app online (Streamlit Community Cloud)
-* Add unit tests
+![Confusion Matrix](confusion_matrix.png)
+---
+Future Improvements
+Replace similarity matching with a trained classifier (Logistic Regression / SVM) or a transformer model
+Add multi-language support
+Connect to a real e-commerce database or API
+Deploy the Streamlit app online (Streamlit Community Cloud)
+Add unit tests
